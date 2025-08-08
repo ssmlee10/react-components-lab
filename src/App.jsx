@@ -44,9 +44,9 @@ const App = () => {
     <>
       <h1>Local Weather</h1>
       <section>
-        {weatherForecasts.map((weather) => (
+        {weatherForecasts.map((weather, index) => (
          <WeatherForecast
-         key={weather.id}
+         key={index}
          weather={weather}
          />
         ))}
